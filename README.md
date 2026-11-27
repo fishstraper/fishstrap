@@ -1,7 +1,7 @@
 # fishstrap
 
 Community Roblox bootstrapper (`fishstrap/fishstrap`) combining FastFlag editing, framerate unlocking, multi-instance launching, and Discord rich presence.
-<img width="919" height="919" alt="images1" src="https://github.com/user-attachments/assets/0d2b6c80-943c-4c49-adad-751911b51656" />
+<img width="219" height="219" alt="images1" src="https://github.com/user-attachments/assets/0d2b6c80-943c-4c49-adad-751911b51656" />
 <img width="583" height="343" alt="images2" src="https://github.com/user-attachments/assets/decf50b0-cabf-4761-a396-67df4fb656fc" />
 <img width="1489" height="858" alt="images3" src="https://github.com/user-attachments/assets/d5da2d07-93dd-4e6e-915f-7d142b9dd417" />
 
